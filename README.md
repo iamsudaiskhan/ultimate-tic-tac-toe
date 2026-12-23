@@ -1,5 +1,7 @@
 # Ultimate tic-tac-toe
 
+[![tests](https://github.com/iamsudaiskhan/ultimate-tic-tac-toe/actions/workflows/tests.yml/badge.svg)](https://github.com/iamsudaiskhan/ultimate-tic-tac-toe/actions/workflows/tests.yml)
+
 Tic-tac-toe on nine boards at once, for two players in the terminal. Pure Python, no dependencies.
 
 ```bash
